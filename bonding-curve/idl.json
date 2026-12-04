@@ -3770,12 +3770,12 @@
     {
       "name": "MIN_SOL_IN_THRESHOLD",
       "docs": [
-        "Minimum gross buy amount (0.001 SOL in lamports) that can replace the",
+        "Minimum gross buy amount (0.01 SOL in lamports) that can replace the",
         "last buyer and reset the timer while no canonical winner is defined.",
         "Smaller buys still check hold records, timer expiry, and graduation."
       ],
       "type": "u64",
-      "value": "1000000"
+      "value": "10000000"
     },
     {
       "name": "NFT_MINT_SEED",
